@@ -23,7 +23,7 @@ spec:
         app: dati-semantic-lodview
       name: dati-semantic-lodview
       annotations:
-        wordpress-bootstrap-trigger: bootstrap-20261130-139-5fc5694
+        wordpress-bootstrap-trigger: bootstrap-20261130-141-c9a320c
     spec:
       containers:
         - env:
@@ -41,7 +41,7 @@ spec:
               value: Schema è il catalogo in continua evoluzione, che armonizza e standardizza i modelli di dati condivisi e garantisce che formato e significato delle informazioni scambiate siano preservati e compresi durante gli scambi.
             - name: LodViewhomeContent
               value: Questo strumento consente la navigazione web dei contenuti delle ontologie e dei vocabolari controllati per la pubblica amministrazione.
-          image: ghcr.io/teamdigitale/dati-semantic-lodview:20261130-139-5fc5694
+          image: ghcr.io/teamdigitale/dati-semantic-lodview:20261130-141-c9a320c
           imagePullPolicy: Always
           livenessProbe:
             failureThreshold: 300
