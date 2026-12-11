@@ -43,7 +43,7 @@ spec:
               value: "/lodview/staticResources/"
             - name: LodViewpublicUrlPrefix
               value: "/lodview/"
-          image: ghcr.io/teamdigitale/dati-semantic-lodview:20260414-134-5605877
+          image: ghcr.io/teamdigitale/dati-semantic-lodview:20261130-141-c9a320c
           imagePullPolicy: Always
           name: dati-semantic-lodview
           livenessProbe:
